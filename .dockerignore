@@ -1,0 +1,13 @@
+target/
+.mvn/
+mvnw
+mvnw.cmd
+.git
+.gitignore
+README.MD
+.idea
+.vscode
+*.iml
+.DS_Store
+mariadb-data/
+

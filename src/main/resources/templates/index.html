@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title th:text="${titulo}">Billetera</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 min-h-screen flex items-center justify-center p-5">
+    <div class="bg-white rounded-3xl shadow-2xl p-10 max-w-2xl w-full text-center">
+        <h1 class="text-5xl font-bold text-indigo-600 mb-3">
+            💼 <span th:text="${titulo}">Billetera</span>
+        </h1>
+        <p class="text-xl text-gray-600 mb-8" th:text="${mensaje}">Bienvenido</p>
+
+        <div class="bg-green-50 border-l-4 border-green-500 p-5 rounded-lg mb-6">
+            <p class="text-lg text-gray-800">✅ Aplicación funcionando correctamente</p>
+        </div>
+
+        <div class="mt-8 pt-8 border-t-2 border-gray-200">
+            <h2 class="text-2xl font-semibold text-gray-800 mb-4">Información del Sistema</h2>
+            <p class="text-gray-600 leading-relaxed mb-3">
+                Esta es tu aplicación de billetera para registrar y gestionar información.
+            </p>
+            <p class="text-gray-600 leading-relaxed mb-6">
+                La configuración de la base de datos se realizará después.
+            </p>
+            
+            <div class="bg-orange-50 border border-orange-200 rounded-lg p-4 mt-6">
+                <p class="text-orange-900">
+                    💡 <strong>Nota:</strong> Recuerda configurar la conexión a tu base de datos Docker en 
+                    <code class="bg-orange-100 px-2 py-1 rounded text-sm">application.properties</code>
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
